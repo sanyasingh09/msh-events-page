@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MeitY Startup Hub — Events</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">MeitY Startup Hub</div>
+    <nav class="links">
+      <a href="#upcoming">Upcoming</a>
+      <a href="#past">Past</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="controls">
+      <input id="q" type="text" placeholder="Search by title, location or category">
+      <select id="cat">
+        <option value="">All categories</option>
+      </select>
+      <select id="loc">
+        <option value="">All locations</option>
+      </select>
+      <button id="reset">Reset</button>
+    </section>
+
+    <section id="upcoming">
+      <h2>Upcoming Events</h2>
+      <div id="upcoming-list" class="grid"></div>
+    </section>
+
+    <section id="past">
+      <h2>Past Events</h2>
+      <div id="past-list" class="grid"></div>
+    </section>
+
+    <section id="about">
+      <h2>About this page</h2>
+      <p>Demo events page created for the MeitY Startup Hub assignment. Data is dummy. You can host this on GitHub Pages and share a public link.</p>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button id="close" class="close">×</button>
+      <h3 id="m-title"></h3>
+      <p id="m-dt"></p>
+      <p id="m-loc"></p>
+      <p id="m-desc"></p>
+      <div class="actions">
+        <a id="m-link" href="#" target="_blank" rel="noopener">Open link</a>
+        <a id="m-ics" href="#" download>Add to calendar (.ics)</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">© 2025 MeitY Startup Hub — Demo</footer>
+  <script src="script.js"></script>
+</body>
+</html>

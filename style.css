@@ -1,0 +1,61 @@
+:root {
+  --bg: #0b1220;
+  --card: #0f1a2b;
+  --text: #e8eefb;
+  --muted: #9fb1d1;
+  --accent: #5bbcff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, Arial, sans-serif; color: var(--text); background: var(--bg); }
+
+.nav {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px 24px; background: #111a2e; border-bottom: 1px solid #1e2f4f;
+  position: sticky; top: 0;
+}
+.nav a { color: var(--muted); margin-left: 16px; text-decoration: none; }
+.brand { font-weight: 700; color: var(--text); }
+
+.wrap { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+
+.controls {
+  display: grid; grid-template-columns: 1fr 180px 180px 100px; gap: 12px;
+  background: var(--card); padding: 12px; border-radius: 16px; margin-bottom: 30px;
+}
+.controls input, .controls select, .controls button {
+  padding: 10px; border-radius: 12px; border: 1px solid #26385d;
+  background: #0a1423; color: var(--text);
+}
+.controls button { cursor: pointer; }
+
+h2 { margin: 24px 0 10px; }
+
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(260px,1fr)); gap: 16px;
+}
+.card {
+  background: var(--card); border: 1px solid #1e2f4f; border-radius: 16px; padding: 16px;
+  transition: transform .15s ease, border-color .15s ease;
+}
+.card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.title { font-weight: 700; margin-bottom: 8px; }
+.row { color: var(--muted); font-size: 14px; margin-bottom: 4px; }
+
+.footer { text-align: center; color: var(--muted); padding: 30px 0 40px; }
+
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,.55); display: grid; place-items: center; }
+.hidden { display: none; }
+.modal-card {
+  width: min(600px,90%); background: var(--card); border: 1px solid #1e2f4f; border-radius: 16px; padding: 20px;
+}
+.close { float: right; background: none; border: none; color: var(--muted); font-size: 22px; cursor: pointer; }
+.actions { margin-top: 14px; display: flex; gap: 12px; }
+.actions a {
+  text-decoration: none; color: var(--text); border: 1px solid #2a4470; padding: 8px 10px; border-radius: 12px;
+}
+.actions a:hover { border-color: var(--accent); }
+
+@media (max-width:700px){
+  .controls { grid-template-columns: 1fr; }
+}
